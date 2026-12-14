@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-paper: #ffffff;
+  --bg-secondary: #f7f8f8;
+  --text-ink: #171a1c;
+  --text-muted: #777e83;
+  --border-hairline: #e6e9e9;
+  --accent-teal: #38bfb2;
+}
+
+html {
+  scroll-behavior: auto;
+  background-color: var(--bg-paper);
+  color: var(--text-ink);
+  color-scheme: light;
+}
+
+body {
+  background-color: var(--bg-paper);
+  color: var(--text-ink);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(56, 191, 178, 0.2);
+  color: #171a1c;
+}
+
+/* Subtle architectural grid for selective technical sections */
+.bg-studio-grid {
+  background-size: 72px 72px;
+  background-image:
+    linear-gradient(to right, rgba(23, 26, 28, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(23, 26, 28, 0.035) 1px, transparent 1px);
+}
+
+/* WCAG 2.2 AA accessible focus outline */
+:focus-visible {
+  outline: 2px solid #38bfb2;
+  outline-offset: 3px;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ffffff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d9dfdf;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b9c2c2;
+}
